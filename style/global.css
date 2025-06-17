@@ -1,4 +1,18 @@
+:root {
+	/* для текста */
+	--color-primary:#FFFFFF;
+	--color-second:#CECACA;
+	--color-third:#343434;
+	--color-fourth:#73808D;
+	--color-fifth:#545454;
+	--color-sixth:#FAFAFA;
+	/* карточки */
+	--color-card:rgba(196, 196, 196, 0.3);
+	--color-small-card:rgba(196, 196, 196, 0.35);
+	--color-circle:#3B5999;
 
+
+}
 *{
 	box-sizing: border-box;
 }
