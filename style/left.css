@@ -1,6 +1,11 @@
 h2 {
 	color: var(--color-primary);
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 18px;
+	letter-spacing: 0px;
 }
+
 a{
 	text-decoration: none;
 	color:var(--color-primary) ;
@@ -58,16 +63,7 @@ padding: 0;
 	color: var(--color-primary-two);
 	list-style-type: none;
 }
-/* названия блоков */
-.about-spetc__name,
-.about-languge__name,
-.about-social__name{
-	color: var(--color-primary);
-	font-weight: 700;
-	font-size: 14px;
-	line-height: 18px;
-	letter-spacing: 0px;
-}
+
 /* листы */
 .about-spetc__item,
 .about-languge__item,
@@ -77,4 +73,10 @@ padding: 0;
 	font-size: 14px;
 	line-height: 16px;
 	letter-spacing: 0px;
+}
+.info-person-gorod{
+	font-weight: 400;
+	font-size: 36px;
+	line-height: 100%;
+	
 }
