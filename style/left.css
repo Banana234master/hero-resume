@@ -1,0 +1,80 @@
+h2 {
+	color: var(--color-primary);
+}
+a{
+	text-decoration: none;
+	color:var(--color-primary) ;
+}
+/* картинка */
+.enif{
+	width: 110px;
+	height: 110px;
+	border-radius: 100px;
+	margin-left:128px;
+}
+/* блок */
+.left-part{
+	width: 430px;
+	height: 1048px;
+	min-width: 350px;
+	gap: 24px;
+	padding: 32px;
+	border-radius: 10px;
+	display: flex;
+	flex-direction: column;
+	background: var(--color-card);
+	
+}
+/* маленькие блоки */
+.prosrach{
+	color: var(--color-second);
+}
+.contact-info div{
+	background-color: var(--color-small-card);
+	color: var(--color-primary);
+	border-radius: 10px;
+	margin: 0 auto;
+	height: 38px;
+	padding: 8px 16px;
+	align-items: center;
+	margin-bottom: 8px;
+}
+.contact-info img {
+	padding-right: 24px ;
+	
+}
+.about-spetc,
+.about-languge,
+.about-social{
+	background-color: var(--color-small-card);
+	border-radius: 10px;
+	padding: 16px;
+	margin-bottom: 8px;
+}
+.about-languge__list{
+padding: 0;
+}
+.about-languge__item{
+	color: var(--color-primary-two);
+	list-style-type: none;
+}
+/* названия блоков */
+.about-spetc__name,
+.about-languge__name,
+.about-social__name{
+	color: var(--color-primary);
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 18px;
+	letter-spacing: 0px;
+}
+/* листы */
+.about-spetc__item,
+.about-languge__item,
+.about-social__item{
+	color: var(--color-primary-two);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 16px;
+	letter-spacing: 0px;
+}

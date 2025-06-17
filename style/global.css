@@ -1,11 +1,11 @@
 :root {
 	/* для текста */
 	--color-primary:#FFFFFF;
+	--color-primary-two: #FAFAFA;
 	--color-second:#CECACA;
 	--color-third:#343434;
 	--color-fourth:#73808D;
 	--color-fifth:#545454;
-	--color-sixth:#FAFAFA;
 	/* карточки */
 	--color-card:rgba(196, 196, 196, 0.3);
 	--color-small-card:rgba(196, 196, 196, 0.35);
@@ -18,4 +18,6 @@
 }
 body{
 	background: linear-gradient(180deg, rgba(3, 56, 244, 0.71) 0%, rgba(224, 37, 206, 0.79) 93.75%);
+	display: flex;
+	font-family: Play;
 }
