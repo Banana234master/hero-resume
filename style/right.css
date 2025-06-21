@@ -19,20 +19,39 @@
 	flex-direction: column;
 	gap: 12px;
 }
+/* header */
+.about-info__header,
+.experience__header,
+.education__header,
+.skills__header,
+.hobby__header{
+	display: flex;
+	align-items: center;
+}
+/* line */
+.about-info__line,
+.experience__line,
+.education__line,
+.skills__line,
+.hobby__line{
+	width: 100%;
+	border-top: 1px solid #545454;
+}
 /* названия блока */
 .about-info__name,
 .experience__name,
-.education_name,
-.skills_name,
-.hobby_name {
-	background: var(--color-fifth);
+.education__name,
+.skills__name,
+.hobby__name {
+	display: flex;
+	justify-content: center;
+	align-items: center;
 	width: 164px;
 	height: 24px;
 	border-radius: 4px;
-	border: 1px solid #545454;
-	margin: 0;
+	background: var(--color-fifth);
+	
 }
-
 /* Заголовки жирный шрифт */
 .experience__heading,
 .education__heading {
@@ -120,4 +139,10 @@
 	align-items: center;
 	gap: 4px;
 }
-
+.about-info__name,
+.experience__name,
+.education_name,
+.skills_name,
+.hobby_name::after{
+	border-left: 1px red;
+}
