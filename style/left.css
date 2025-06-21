@@ -117,6 +117,7 @@
 /* круги */
 .about-language__level{
 	display: flex;
+	gap: 0.25rem;
 }
 .about-language__item{
 	display: flex;
