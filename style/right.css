@@ -1,7 +1,7 @@
 /* правый блок */
 .right-part{
 	background: var(--color-primary);
-	width: 50vw;
+	width: 38.4375vw;
 	max-width: 90vw;
 	min-width: 506px;
 	height: 1048px;
